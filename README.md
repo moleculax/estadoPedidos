@@ -11,8 +11,6 @@
 
 ![Captura de pantalla del workflow de pedidos](https://raw.githubusercontent.com/moleculax/estadoPedidos/main/screen.png)
 
->
-
 ## 📋 Tabla de Contenidos
 
 - [Descripción General](#-descripción-general)
@@ -48,7 +46,7 @@ Este workflow automatiza el proceso de gestión de pedidos diarios. Cada 10 minu
 | 4 | entregado | Verde claro | Solo registro en Sheets |
 | 5 | cancelado | Rojo | Registro + Email |
 
-## �?Características
+## ✨ Características
 
 | Característica | Descripción |
 |----------------|-------------|
@@ -60,7 +58,7 @@ Este workflow automatiza el proceso de gestión de pedidos diarios. Cada 10 minu
 | **Email profesional** | HTML responsive con diseño moderno |
 | **Traqueo de notificaciones** | Estado 'N' (no enviado) / 'E' (enviado) |
 
-## 🏗�?Arquitectura del Workflow
+## 🏗️ Arquitectura del Workflow
 
 ```mermaid
 graph TB
@@ -80,4 +78,4 @@ graph TB
     
     style A fill:#667eea,color:#fff
     style D fill:#f59e0b,color:#fff
-    style J fill:#10b981,color:#fff# estadoPedidos
+    style J fill:#10b981,color:#fff
